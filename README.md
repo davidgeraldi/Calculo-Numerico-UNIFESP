@@ -212,4 +212,4 @@ Os GIFs e o CSV não estão versionados: são gerados ao executar os notebooks (
 
 ## Autor
 
-**David** — estudante de Ciência da Computação na UNIFESP · [@davidgeraldi](https://github.com/davidgeraldi)
+**David Geraldi** — estudante de Ciência da Computação na UNIFESP · [@davidgeraldi](https://github.com/davidgeraldi)
